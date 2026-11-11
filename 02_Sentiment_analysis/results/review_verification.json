@@ -1,0 +1,416 @@
+{
+  "source_filename": "04_movie_review_annotated (1).ipynb",
+  "source_sha256": "63196a4233344455bae6f7b46be2144da5b77d6f1bc24891484d4a42ffc35327",
+  "source_cells": 139,
+  "submission_cells": 121,
+  "mapping": [
+    {
+      "source_cell_1based": 5,
+      "submission_cell_1based": 3,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 8,
+      "submission_cell_1based": 8,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 11,
+      "submission_cell_1based": 9,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 15,
+      "submission_cell_1based": 11,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 18,
+      "submission_cell_1based": 13,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 21,
+      "submission_cell_1based": 15,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 24,
+      "submission_cell_1based": 17,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 27,
+      "submission_cell_1based": 22,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 30,
+      "submission_cell_1based": 24,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 33,
+      "submission_cell_1based": 25,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 36,
+      "submission_cell_1based": 27,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 39,
+      "submission_cell_1based": 29,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 42,
+      "submission_cell_1based": 31,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 45,
+      "submission_cell_1based": 33,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 48,
+      "submission_cell_1based": 36,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 51,
+      "submission_cell_1based": 38,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 54,
+      "submission_cell_1based": 40,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 58,
+      "submission_cell_1based": 44,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 61,
+      "submission_cell_1based": 46,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 64,
+      "submission_cell_1based": 48,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 67,
+      "submission_cell_1based": 50,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 71,
+      "submission_cell_1based": 54,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 74,
+      "submission_cell_1based": 55,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 77,
+      "submission_cell_1based": 56,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 78,
+      "submission_cell_1based": 57,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 79,
+      "submission_cell_1based": 59,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 80,
+      "submission_cell_1based": 60,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": [
+        81,
+        82
+      ],
+      "submission_cell_1based": 62,
+      "code_unchanged": false,
+      "outputs_unchanged": false
+    },
+    {
+      "source_cell_1based": 85,
+      "submission_cell_1based": 65,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 86,
+      "submission_cell_1based": 66,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 87,
+      "submission_cell_1based": 67,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 88,
+      "submission_cell_1based": 68,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 90,
+      "submission_cell_1based": 71,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 91,
+      "submission_cell_1based": 72,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 92,
+      "submission_cell_1based": 73,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 93,
+      "submission_cell_1based": 74,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 95,
+      "submission_cell_1based": 76,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 96,
+      "submission_cell_1based": 77,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 97,
+      "submission_cell_1based": 80,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 99,
+      "submission_cell_1based": 84,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 100,
+      "submission_cell_1based": 85,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 101,
+      "submission_cell_1based": 86,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 102,
+      "submission_cell_1based": 88,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 103,
+      "submission_cell_1based": 90,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 107,
+      "submission_cell_1based": 93,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 108,
+      "submission_cell_1based": 94,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 110,
+      "submission_cell_1based": 96,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 112,
+      "submission_cell_1based": 98,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 113,
+      "submission_cell_1based": 101,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 114,
+      "submission_cell_1based": 102,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 115,
+      "submission_cell_1based": 106,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 116,
+      "submission_cell_1based": 107,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 117,
+      "submission_cell_1based": 109,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 118,
+      "submission_cell_1based": 110,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 119,
+      "submission_cell_1based": 114,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 120,
+      "submission_cell_1based": 115,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 121,
+      "submission_cell_1based": 117,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    },
+    {
+      "source_cell_1based": 122,
+      "submission_cell_1based": 118,
+      "code_unchanged": true,
+      "outputs_unchanged": true
+    }
+  ],
+  "source_snapshot": "C:\\Users\\User\\Desktop\\자연어처리\\project\\04-movie-review\\notebooks\\04_movie_review_executed_snapshot_20261110.ipynb",
+  "training_rerun": false,
+  "original_figures": [
+    "results\\review_lengths.png",
+    "results\\lstm_learning_curves.png",
+    "results\\baseline_comparison.png",
+    "results\\word2vec_comparison.png"
+  ],
+  "excluded_code_cells_1based": [
+    81,
+    82,
+    106,
+    109,
+    111
+  ],
+  "exclusion_reason": "LSTM 반복 통합 및 대체된 Word2Vec 경로·구형 로드 제외",
+  "verified_at": "2026-11-11T09:25:16.901992+09:00",
+  "notebook_schema_valid": true,
+  "retained_source_output_execution_count_equal": 57,
+  "code_cells_syntax_valid": 58,
+  "active_error_outputs": 0,
+  "source_file_unchanged": true,
+  "original_figures_byte_equal": 4,
+  "exported_tables_verified": true,
+  "embedding_neighbor_rows": 60,
+  "local_links_checked": 6,
+  "small_cpu_smoke": {
+    "LSTM": {
+      "shape": [
+        4,
+        1
+      ],
+      "finite": true,
+      "one_step_backward": true,
+      "evaluation_preserves_weights": true
+    },
+    "CNN": {
+      "shape": [
+        4,
+        1
+      ],
+      "finite": true,
+      "one_step_backward": true,
+      "evaluation_preserves_weights": true
+    },
+    "MaxPool": {
+      "shape": [
+        4,
+        1
+      ],
+      "finite": true,
+      "one_step_backward": true,
+      "evaluation_preserves_weights": true
+    }
+  },
+  "full_training_rerun": false,
+  "checkpoint_accuracy_reevaluated": false
+}

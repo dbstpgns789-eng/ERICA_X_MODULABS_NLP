@@ -2,3 +2,6 @@
 01_Text_data/results/*.csv -text
 # The original peer-review template is kept verbatim, including whitespace.
 01_Text_data/learning/PRT_original.md -whitespace
+
+02_Sentiment_analysis/results/*.csv -text whitespace=cr-at-eol
+02_Sentiment_analysis/learning/PRT_original.md -whitespace

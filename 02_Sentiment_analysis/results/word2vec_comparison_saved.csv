@@ -1,0 +1,3 @@
+﻿model,selected_epoch,val_loss,val_accuracy,mean_seconds
+cnn_random200,2,0.3381,85.34%,78.11
+cnn_w2v200,3,0.3271,85.99%,76.93

@@ -1,0 +1,4 @@
+﻿model,selected_epoch,val_loss,val_accuracy,mean_seconds
+LSTM,8,0.3432,85.31%,57.12
+CNN,7,0.3556,84.81%,18.18
+MaxPool,10,0.3904,82.43%,15.11

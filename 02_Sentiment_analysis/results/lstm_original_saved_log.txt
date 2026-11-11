@@ -1,0 +1,8 @@
+검증 손실 최저 모델 저장
+Epoch 4 | train loss 0.3356, acc 85.79% | val loss 0.3555, acc 84.64% | 68.1초
+Epoch 5 | train loss 0.3177, acc 86.61% | val loss 0.3496, acc 85.02% | 57.8초 | 최선 모델 저장
+Epoch 6 | train loss 0.3026, acc 87.41% | val loss 0.3503, acc 84.86% | 54.0초
+Epoch 7 | train loss 0.2909, acc 88.00% | val loss 0.3474, acc 85.33% | 55.8초 | 최선 모델 저장
+Epoch 8 | train loss 0.2801, acc 88.57% | val loss 0.3432, acc 85.31% | 54.1초 | 최선 모델 저장
+Epoch 9 | train loss 0.2707, acc 88.96% | val loss 0.3485, acc 85.24% | 53.7초
+Epoch 10 | train loss 0.2620, acc 89.46% | val loss 0.3462, acc 85.15% | 54.4초

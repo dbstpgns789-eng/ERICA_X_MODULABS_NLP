@@ -1,0 +1,3 @@
+﻿model,selected_epoch,test_count,test_loss,test_accuracy,nonoverlap_count,nonoverlap_loss,nonoverlap_accuracy
+cnn_random200,2,49997,0.3405,85.06%,48850,0.3435,84.88%
+cnn_w2v200,3,49997,0.3334,85.64%,48850,0.3361,85.49%
