@@ -1,0 +1,9 @@
+epoch,train_loss,validation_loss,elapsed_seconds,source
+1,6.6688,6.0811,496,reported_colab_output
+2,5.7620,5.4292,518,reported_colab_output
+3,5.1768,5.0794,527,reported_colab_output
+4,4.7763,4.8441,534,reported_colab_output
+5,4.4589,4.6851,539,reported_colab_output
+6,4.1942,4.5750,512,reported_colab_output
+7,3.9665,4.4896,506,reported_colab_output
+8,3.7681,4.4400,499,reported_colab_output
