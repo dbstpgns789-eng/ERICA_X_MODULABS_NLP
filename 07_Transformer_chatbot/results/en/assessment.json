@@ -1,0 +1,102 @@
+[
+  {
+    "question": "we're years from that. john, i'm asking you: please, come in, we'll shut down the system until we get this thing figured out.",
+    "judgment": "아님",
+    "reason": "질문 내용과 무관하게 모든 입력에 같은 답 i'm not sure.를 생성했다."
+  },
+  {
+    "question": "i'll kill you for that!",
+    "judgment": "아님",
+    "reason": "질문 내용과 무관하게 모든 입력에 같은 답 i'm not sure.를 생성했다."
+  },
+  {
+    "question": "did you pick up the car?",
+    "judgment": "아님",
+    "reason": "질문 내용과 무관하게 모든 입력에 같은 답 i'm not sure.를 생성했다."
+  },
+  {
+    "question": "i wanna join up, mr. rasczak. i think i have what it take to be a citizen.",
+    "judgment": "아님",
+    "reason": "질문 내용과 무관하게 모든 입력에 같은 답 i'm not sure.를 생성했다."
+  },
+  {
+    "question": "will he find us and kill us? yes... or one of the others. you know there's only one place to go now...",
+    "judgment": "일부",
+    "reason": "죽이러 올지 묻는 불확실한 질문이라 모르겠다는 대답이 성립하지만, 20개 질문 모두에 같은 답을 냈다."
+  },
+  {
+    "question": "would you like to take me there, so that we can get warm, sir?",
+    "judgment": "아님",
+    "reason": "질문 내용과 무관하게 모든 입력에 같은 답 i'm not sure.를 생성했다."
+  },
+  {
+    "question": "and things sort of just went downhill from there.",
+    "judgment": "아님",
+    "reason": "질문 내용과 무관하게 모든 입력에 같은 답 i'm not sure.를 생성했다."
+  },
+  {
+    "question": "but i mean really... wonderfully... great.",
+    "judgment": "아님",
+    "reason": "질문 내용과 무관하게 모든 입력에 같은 답 i'm not sure.를 생성했다."
+  },
+  {
+    "question": "tell them he was trying to save the young boy's life, and that he died heroically like the other firemen.",
+    "judgment": "아님",
+    "reason": "질문 내용과 무관하게 모든 입력에 같은 답 i'm not sure.를 생성했다."
+  },
+  {
+    "question": "what is wrong with you? what? you're going away. you're getting help somewhere.",
+    "judgment": "일부",
+    "reason": "무엇이 문제냐는 추궁에 모르겠다고 회피하는 대답으로 읽을 수 있지만, 질문 내용을 반영한 근거는 없다."
+  },
+  {
+    "question": "what do you mean, i'm here?",
+    "judgment": "일부",
+    "reason": "무슨 뜻이냐는 되물음에 모르겠다는 대답이 문법적으로 이어지지만, 입력과 무관한 고정 답변이다."
+  },
+  {
+    "question": "i'm going to be number thirty-two, like magic.",
+    "judgment": "아님",
+    "reason": "질문 내용과 무관하게 모든 입력에 같은 답 i'm not sure.를 생성했다."
+  },
+  {
+    "question": "okay. why don't we do something visionary. change your destiny, peggy sue. change your destiny and marry me.",
+    "judgment": "아님",
+    "reason": "질문 내용과 무관하게 모든 입력에 같은 답 i'm not sure.를 생성했다."
+  },
+  {
+    "question": "i like it up here.",
+    "judgment": "아님",
+    "reason": "질문 내용과 무관하게 모든 입력에 같은 답 i'm not sure.를 생성했다."
+  },
+  {
+    "question": "your uncle phil told me.",
+    "judgment": "아님",
+    "reason": "질문 내용과 무관하게 모든 입력에 같은 답 i'm not sure.를 생성했다."
+  },
+  {
+    "question": "i'm going to look for him on my own. fuck this.",
+    "judgment": "아님",
+    "reason": "질문 내용과 무관하게 모든 입력에 같은 답 i'm not sure.를 생성했다."
+  },
+  {
+    "question": "i can't help it. i can't stop him from anything.",
+    "judgment": "아님",
+    "reason": "질문 내용과 무관하게 모든 입력에 같은 답 i'm not sure.를 생성했다."
+  },
+  {
+    "question": "you gotta be kidding.",
+    "judgment": "아님",
+    "reason": "질문 내용과 무관하게 모든 입력에 같은 답 i'm not sure.를 생성했다."
+  },
+  {
+    "question": "what the hell am i doing wrong? just because jake is training, i can't go out? what am i, a goddamn prisoner?",
+    "judgment": "일부",
+    "reason": "내가 뭘 잘못했냐는 질문에 모르겠다는 대답이 성립하지만, 질문 내용을 반영한 근거는 없다."
+  },
+  {
+    "question": "breakfast beetle? beetle? beetle fruit? fruit bat? fruit battle? volkswagen? fruit wagon?",
+    "judgment": "아님",
+    "reason": "질문 내용과 무관하게 모든 입력에 같은 답 i'm not sure.를 생성했다."
+  }
+]

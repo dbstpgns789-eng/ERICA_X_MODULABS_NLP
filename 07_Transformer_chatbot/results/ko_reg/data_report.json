@@ -1,0 +1,82 @@
+{
+  "stats": {
+    "raw": 11823,
+    "empty": 0,
+    "duplicates": 73,
+    "kept": 11750,
+    "questions_with_multiple_answers": 85,
+    "multiple_answer_examples": [
+      {
+        "question": "고양이 키우고 싶어",
+        "answers": [
+          "가족들과 상의해보세요.",
+          "자신을 먼저 키우세요."
+        ]
+      },
+      {
+        "question": "공시 준비 힘들어",
+        "answers": [
+          "잘 될 거예요.",
+          "합격 기원해요!"
+        ]
+      },
+      {
+        "question": "너무 힘들다",
+        "answers": [
+          "지금 무슨 말을 해도 와닿지 않겠지만 잘 이겨낼 거라 믿어요.",
+          "휴가가 간절하겠네요."
+        ]
+      }
+    ],
+    "splits": {
+      "train": 9400,
+      "val": 1175,
+      "test": 1175
+    },
+    "sha256": "287eb129695b577321c80ad397bb3c2279164d4ca577874d129fd3db5b30afe2",
+    "tokenizer_vocab": 8000,
+    "unique_question_overlap": 0,
+    "group_overlap": 0,
+    "truncated": {
+      "train": {
+        "questions": 0,
+        "answers": 0
+      },
+      "val": {
+        "questions": 0,
+        "answers": 0
+      },
+      "test": {
+        "questions": 0,
+        "answers": 0
+      }
+    }
+  },
+  "normalization_examples": [],
+  "token_example": {
+    "question": "외로워",
+    "answer": "친구를 사귀어 보세요.",
+    "pieces": [
+      "▁외로워"
+    ],
+    "question_ids": [
+      1,
+      1894,
+      2
+    ],
+    "decoder_input": [
+      1,
+      1402,
+      6563,
+      346,
+      6796
+    ],
+    "labels": [
+      1402,
+      6563,
+      346,
+      6796,
+      2
+    ]
+  }
+}

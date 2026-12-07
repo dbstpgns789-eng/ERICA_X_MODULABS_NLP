@@ -1,0 +1,6 @@
+torch
+sentencepiece
+matplotlib
+ipykernel
+nbformat
+nbclient

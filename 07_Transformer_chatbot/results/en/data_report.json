@@ -1,0 +1,199 @@
+{
+  "stats": {
+    "raw": 50000,
+    "empty": 75,
+    "duplicates": 113,
+    "kept": 49812,
+    "questions_with_multiple_answers": 1058,
+    "multiple_answer_examples": [
+      {
+        "question": "yeah.",
+        "answers": [
+          "...and i thought i'd come in and...and we could replay, uh, the whole, uh...",
+          "...hannah read it, she got really angry, and... you know, then i felt badly, so i--",
+          "...just for a second. so, now i got that out of my system and i can go back to the thing that makes me happiest.",
+          "a lot of works."
+        ]
+      },
+      {
+        "question": "maybe.",
+        "answers": [
+          "if mulwray was murdered, she was probably one of the last people to see him.",
+          "that's good...",
+          "then again, your dad's got his own memories and he's got his own life now...i think this is a secret just between you and your mom.",
+          "well, suppose he does?"
+        ]
+      },
+      {
+        "question": "no.",
+        "answers": [
+          "\"harold, the patron saint of taxidermy.\"",
+          "\"no,\" what?",
+          "...lily...?",
+          "...would it kill you to say something?"
+        ]
+      }
+    ],
+    "splits": {
+      "train": 39849,
+      "val": 4982,
+      "test": 4981
+    },
+    "sha256": "3bde8a571f615201bc2d2453e22878090719638592f774720eddec739de8c900",
+    "tokenizer_vocab": 8000,
+    "unique_question_overlap": 0,
+    "group_overlap": 0,
+    "truncated": {
+      "train": {
+        "questions": 2505,
+        "answers": 2730
+      },
+      "val": {
+        "questions": 403,
+        "answers": 410
+      },
+      "test": {
+        "questions": 377,
+        "answers": 403
+      }
+    }
+  },
+  "normalization_examples": [
+    {
+      "before": [
+        "My room!",
+        "Mine, too."
+      ],
+      "after": [
+        "my room!",
+        "mine, too."
+      ]
+    },
+    {
+      "before": [
+        "Mine, too.",
+        "What were they looking for?"
+      ],
+      "after": [
+        "mine, too.",
+        "what were they looking for?"
+      ]
+    },
+    {
+      "before": [
+        "Get out of here.",
+        "It's really that bad?"
+      ],
+      "after": [
+        "get out of here.",
+        "it's really that bad?"
+      ]
+    },
+    {
+      "before": [
+        "Can somebody tell me what the object of the exercise is here?",
+        "Seafood salad.  You ever operate a jet ski?"
+      ],
+      "after": [
+        "can somebody tell me what the object of the exercise is here?",
+        "seafood salad. you ever operate a jet ski?"
+      ]
+    },
+    {
+      "before": [
+        "Show me the animal, Jerry!",
+        "Right up ahead, buddy --"
+      ],
+      "after": [
+        "show me the animal, jerry!",
+        "right up ahead, buddy --"
+      ]
+    }
+  ],
+  "token_example": {
+    "question": "...exactly what do you know about me, mr. gittes?",
+    "answer": "mainly that you're rich and too respectable to want your name in the papers.",
+    "pieces": [
+      "▁...",
+      "ex",
+      "act",
+      "ly",
+      "▁what",
+      "▁do",
+      "▁you",
+      "▁know",
+      "▁about",
+      "▁me",
+      ",",
+      "▁mr",
+      ".",
+      "▁g",
+      "itt",
+      "es",
+      "?"
+    ],
+    "question_ids": [
+      1,
+      250,
+      2596,
+      684,
+      124,
+      63,
+      66,
+      13,
+      96,
+      142,
+      61,
+      7939,
+      378,
+      7926,
+      23,
+      297,
+      48,
+      7941,
+      2
+    ],
+    "decoder_input": [
+      1,
+      2090,
+      124,
+      53,
+      13,
+      7934,
+      12,
+      1839,
+      57,
+      277,
+      7058,
+      27,
+      144,
+      99,
+      558,
+      55,
+      17,
+      2618,
+      7926
+    ],
+    "labels": [
+      2090,
+      124,
+      53,
+      13,
+      7934,
+      12,
+      1839,
+      57,
+      277,
+      7058,
+      27,
+      144,
+      99,
+      558,
+      55,
+      17,
+      2618,
+      7926,
+      2
+    ]
+  }
+}

@@ -9,6 +9,8 @@ ERICA × 모두의연구소 NLP 실습과 프로젝트 기록.
   - 테스트 85.64%·본문 비중복 85.49%, 동일 차원 대조 실험과 gensim 분석·회고·루브릭 근거를 정리했다.
 - [05_News_summary_bot: 뉴스 요약봇 만들기](05_News_summary_bot/README.md)
   - 같은 기사 12건에서 LSTM이 생성한 제목과 Summa가 고른 문장을 비교했다.
+- [07_Transformer_chatbot: 트랜스포머 챗봇 만들기](07_Transformer_chatbot/README.md)
+  - 한국어 챗봇 데이터로 트랜스포머를 학습하고, 질문 바꿔치기와 사전 크기·정규화 2×2 실험으로 맥락에 맞지 않는 원인을 확인했다.
 
 ## 레포지토리 구조도
 
@@ -35,8 +37,10 @@ NaturalLanguageProcessing
 │   ├── .ipynb
 │   └── README.md
 ├── 07_Transformer_chatbot
-│   ├── .ipynb
-│   └── README.md
+│   ├── 08_korean_chatbot.ipynb / 07_english_chatbot.ipynb
+│   ├── README.md / analysis.md / PRT_original.md
+│   ├── data.py / transformer.py / train.py 외 실험 스크립트
+│   └── results/
 ├── 08_Seminar_2
 │   ├── .ipynb
 │   └── README.md
